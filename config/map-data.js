@@ -697,6 +697,13 @@ window.__MAP_DATA = {
       href: "dreg/glorious",
       type: "dreg",
     },
+    {
+      id: "substitution",
+      title: "substitution",
+      date: "Dec 5, 2026",
+      href: "post/substitution",
+      type: "post",
+    },
   ],
 
   connections: [
