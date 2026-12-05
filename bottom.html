@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta property="og:title" content="Codex.bat">
+  <meta property="og:description" content="Codex.bat's website showcasing posts, socials and other important dets.">
+  <meta property="og:image" content="https://codex-bat.github.io/assets/logo.png">
+  <meta property="og:url" content="https://codex-bat.github.io">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Codex.bat">
+  <meta name="twitter:description" content="Codex.bat's website showcasing posts, socials and other important dets.">
+  <meta name="twitter:image" content="https://codex-bat.github.io/assets/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex.bat — silly homepage</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/logo.png">
+  <link rel="icon" type="image/png" href="/assets/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="shortcut icon" href="/assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/assets/site.webmanifest" />
+  <meta name="description" content="Codex.bat's website showcasing posts, socials and other important dets." />
+
+  <link rel="stylesheet" href="assets/css/not-universal-bottom.css">
+  <link rel="stylesheet" href="assets/css/my-eye.css">
+  <link rel="stylesheet" href="assets/css/hub.css">
+  
+  <link rel="stylesheet" href="assets/css/flashers.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Codex.bat</h1>
+      <nav>
+        <a href="/">home</a>
+        <a href="/codex.bat">about me</a>
+      </nav>
+    </header>
+
+    <!-- 1) Mark the container -->
+    <div class="section-header" data-dropdown>
+      <!-- 2) Mark the clickable title -->
+      <h2 id="sectionTitle" data-dropdown-title>posts</h2>
+      <!-- 3) Mark the menu -->
+      <ul class="dropdown-menu" id="dropdownMenu" data-dropdown-menu>
+        <li data-tab="posts">posts</li>
+        <li data-tab="stories">stories</li>
+        <li data-tab="dregs">dregs</li>
+      </ul>
+    </div>
+
+    <div class="tab-content active" id="content-posts" data-dropdown-content="posts">
+      <div id="posts-container">
+        <ul class="post-list">
+         
+      </div>
+    </div>
+
+    <div class="tab-content" id="content-stories" data-dropdown-content="stories">
+      <div id="posts-container">
+      
+      </div>
+    </div>
+
+    <div class="tab-content" id="content-dregs" data-dropdown-content="dregs">
+      <!-- <div class="empty">nothing here yet</div> -->
+    </div>
+
+    <footer>
+      © 2026 Codex.bat All rights reserved
+    </footer>
+  </div>
+
+  <!-- EYE + speech bubble -->
+  <div class="magic-eye" id="magicEye" aria-hidden="true">
+    <div class="eye-pupil" id="eyePupil"></div>
+  </div>
+  <div class="eye-speech" id="eyeSpeech"></div>
+
+  <button class="back-to-top" aria-label="Back to top">↑ top</button>
+
+  <script src="assets/scripts/scroll-up.js"></script>
+  <script src="assets/scripts/omnipresence.js"></script>
+  <script src="assets/scripts/throwup.js"></script>
+
+  <script src="config/map-data.js"></script>
+  <script src="assets/scripts/homelander.js"></script>
+  
+  <script src="assets/scripts/warner-nonbros.js"></script>
+</body>
+
+</html>

@@ -13,7 +13,7 @@
   <meta name="twitter:description" content="Codex.bat's website showcasing posts, socials and other important dets.">
   <meta name="twitter:image" content="https://codex-bat.github.io/assets/logo.png">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Codex.bat — silly homepage</title>
+  <title>Codex.bat — UC</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/logo.png">
   <link rel="icon" type="image/png" href="/assets/favicon-96x96.png" sizes="96x96" />
@@ -23,50 +23,49 @@
   <link rel="manifest" href="/assets/site.webmanifest" />
   <meta name="description" content="Codex.bat's website showcasing posts, socials and other important dets." />
 
-  <link rel="stylesheet" href="assets/css/universal-not-pictures.css">
-  <link rel="stylesheet" href="assets/css/my-eye.css">
-  <link rel="stylesheet" href="assets/css/hub.css">
-  
+  <link rel="stylesheet" href="assets/css/thenewme.css">
+  <link rel="stylesheet" href="assets/css/wuc.css">
+
   <link rel="stylesheet" href="assets/css/flashers.css">
 </head>
 
 <body>
+  <nav class="outer-nav">
+    <a class="nav-link" href="/">home</a>
+    <a class="nav-link" href="/codex.bat">about me</a>
+  </nav>
+
   <div class="container">
+    <div class="wuc-stripe" aria-hidden="true"></div>
+    <p class="wuc-tag">Under construction</p>
+
     <header>
       <h1>Codex.bat</h1>
-      <nav>
-        <a href="/">home</a>
-        <a href="/codex.bat">about me</a>
-      </nav>
     </header>
 
-    <!-- 1) Mark the container -->
-    <div class="section-header" data-dropdown>
-      <!-- 2) Mark the clickable title -->
-      <h2 id="sectionTitle" data-dropdown-title>posts</h2>
-      <!-- 3) Mark the menu -->
-      <ul class="dropdown-menu" id="dropdownMenu" data-dropdown-menu>
-        <li data-tab="posts">posts</li>
-        <li data-tab="stories">stories</li>
-        <li data-tab="dregs">dregs</li>
-      </ul>
+    <div class="prompt" id="statusPrompt">
+      <span class="prompt-path">C:\codex.bat&gt;</span>
+      <label class="prompt-field" for="statusInput">
+        <span class="prompt-key">status:</span>
+        <input id="statusInput" class="prompt-input" type="text" value="nothing" placeholder="nothing"
+          spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="status">
+        <span class="prompt-caret" aria-hidden="true"></span>
+      </label>
+      <span class="prompt-msg" id="statusMsg" aria-live="polite"></span>
     </div>
 
-    <div class="tab-content active" id="content-posts" data-dropdown-content="posts">
-      <div id="posts-container">
-        <ul class="post-list">
-         
+    <section class="wuc" aria-labelledby="wucScream">
+      <div class="wuc-stage">
+        <div class="wuc-art" role="img"
+          aria-label="A stepladder, a bare hanging bulb and a few half-unpacked moving boxes"></div>
+
+        <h2 class="wuc-scream" id="wucScream">sry, my site is going through some changes! :3</h2>
       </div>
-    </div>
+    </section>
 
-    <div class="tab-content" id="content-stories" data-dropdown-content="stories">
-      <div id="posts-container">
-      
-      </div>
-    </div>
-
-    <div class="tab-content" id="content-dregs" data-dropdown-content="dregs">
-      <!-- <div class="empty">nothing here yet</div> -->
+    <div class="wuc-note">
+      <p>if you're here, you might be wondering where everything went. everything is still here! you just have to look
+        elsewhere; all posts are still available at <a class="wuc-link" href="/bottom">the bottom</a></p>
     </div>
 
     <footer>
@@ -74,22 +73,14 @@
     </footer>
   </div>
 
-  <!-- EYE + speech bubble -->
-  <div class="magic-eye" id="magicEye" aria-hidden="true">
-    <div class="eye-pupil" id="eyePupil"></div>
-  </div>
-  <div class="eye-speech" id="eyeSpeech"></div>
-
   <button class="back-to-top" aria-label="Back to top">↑ top</button>
 
   <script src="assets/scripts/scroll-up.js"></script>
-  <script src="assets/scripts/omnipresence.js"></script>
   <script src="assets/scripts/throwup.js"></script>
 
   <script src="config/map-data.js"></script>
-  <script src="assets/scripts/homelander.js"></script>
-  
   <script src="assets/scripts/warner-nonbros.js"></script>
+  <script src="assets/scripts/message-write.js"></script>
 </body>
 
 </html>
