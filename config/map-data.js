@@ -705,11 +705,13 @@ window.__MAP_DATA = {
       type: "post",
     },
     {
-      id: "respect",
-      title: "respect",
+      id: "no-regrets",
+      title: "no regrets",
       date: "Dec 11, 2026",
-      href: "post/respect",
+      href: "post/no-regrets",
       type: "post",
+      hideOnMap: true,
+      hideOnHome: true,
     },
   ],
 
