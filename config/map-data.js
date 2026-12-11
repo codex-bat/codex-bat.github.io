@@ -704,6 +704,13 @@ window.__MAP_DATA = {
       href: "post/substitution",
       type: "post",
     },
+    {
+      id: "respect",
+      title: "respect",
+      date: "Dec 11, 2026",
+      href: "post/respect",
+      type: "post",
+    },
   ],
 
   connections: [
