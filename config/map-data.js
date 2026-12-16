@@ -713,6 +713,13 @@ window.__MAP_DATA = {
       hideOnMap: true,
       hideOnHome: true,
     },
+    {
+      id: "betray",
+      title: "Betrayer",
+      date: "Dec 5, 2026",
+      href: "story/betrayer",
+      type: "story",
+    },
   ],
 
   connections: [
