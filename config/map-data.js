@@ -720,6 +720,13 @@ window.__MAP_DATA = {
       href: "story/betrayer",
       type: "story",
     },
+    {
+      id: "past-archive",
+      title: "past (archive)",
+      date: "Dec 19, 2026",
+      href: "archives/past-archive",
+      type: "post",
+    },
   ],
 
   connections: [
