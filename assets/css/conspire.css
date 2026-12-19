@@ -322,6 +322,71 @@ strong {
     margin-bottom: 1.2rem;
 }
 
+/* ---- inline code / coden: rough, half-dried highlighter ---- */
+.case-file code:not(pre code),
+.case-file coden:not(pre coden) {
+    display: inline;
+    font-family: 'Courier New', 'Courier', monospace;
+    font-size: 0.9em;
+    font-weight: normal;
+    color: #3a2e20;
+    padding: 0.05rem 0.3rem;
+    border: 0;
+    box-shadow: none;
+
+    /* swipe only covers part of the line height, like a hand-dragged marker */
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: 0 90%;
+    background-size: 100% 78%;
+
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    transition: background-size 0.15s ease;
+}
+
+/* code: faded yellow swipe, uneven ends, faint streaks */
+.case-file code:not(pre code) {
+    --swipe:
+        repeating-linear-gradient(98deg, rgba(60, 40, 10, 0.05) 0 1px, transparent 1px 5px),
+        linear-gradient(96deg,
+            rgba(235, 200, 80, 0) 0%,
+            rgba(235, 200, 80, 0.42) 5%,
+            rgba(228, 190, 70, 0.30) 55%,
+            rgba(235, 200, 80, 0.45) 95%,
+            rgba(235, 200, 80, 0) 100%);
+    background-image: var(--swipe);
+    border-radius: 3px 7px 2px 6px / 6px 2px 7px 3px;
+}
+
+/* coden: graphite smudge + dashed pencil line (matches hr / case-header dashes) */
+.case-file coden:not(pre coden) {
+    --swipe:
+        repeating-linear-gradient(98deg, rgba(60, 40, 10, 0.04) 0 1px, transparent 1px 6px),
+        linear-gradient(94deg,
+            rgba(120, 100, 70, 0.04) 0%,
+            rgba(120, 100, 70, 0.16) 8%,
+            rgba(120, 100, 70, 0.11) 60%,
+            rgba(120, 100, 70, 0.17) 100%);
+    background-image: var(--swipe);
+    border-bottom: 1px dashed rgba(188, 159, 108, 0.7);
+    border-radius: 2px 4px 3px 5px / 4px 2px 5px 3px;
+}
+
+/* hover: the swipe just fills in a bit more, like going over it twice */
+.case-file code:not(pre code):hover,
+.case-file coden:not(pre coden):hover {
+    color: #251f18;
+    background-color: transparent;
+    background-image: var(--swipe);
+    background-size: 100% 94%;
+    box-shadow: none;
+}
+
+.case-file coden:not(pre coden):hover {
+    border-bottom-color: rgba(188, 159, 108, 0.95);
+}
+
 @media (max-width: 760px) {
     body {
         padding: 1rem;
