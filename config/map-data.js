@@ -727,6 +727,13 @@ window.__MAP_DATA = {
       href: "archives/past-archive",
       type: "post",
     },
+    {
+      id: "eve",
+      title: "eve",
+      date: "Dec 25, 2026",
+      href: "post/eve",
+      type: "post",
+    },
   ],
 
   connections: [
